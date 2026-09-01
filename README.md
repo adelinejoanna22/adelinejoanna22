@@ -1,23 +1,32 @@
-# Hi there, I'm Adeline Joanna V 👋
+# Hi, I'm Adeline Joanna 👋
 
-🎓 B.Tech Information Technology | 2026 Batch | Velammal College of Engineering & Technology
+B.Tech Information Technology graduate (2026) | Software & Cloud Engineering | AI/ML
 
-## 💼 Experience
-- **Software Development Intern @ Zoho Corp** *(Jan 2025 – Mar 2025)*
-  - Built a Zoho Cliq extension with Backlog API integration & workflow automation
-  - 🏆 3rd Place — CliqTrix '25 Internal Hackathon
+I build things end to end — from database design through cloud deployment — and I learn new stacks by shipping real, working projects rather than just reading docs.
 
-## 🛠️ Tech Stack
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=flat&logo=mysql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+## 🔧 What I work with
 
-## 📌 Projects
-- 📚 **Book Management System** — Spring Boot + React + MySQL
-- ✈️ **Airline Management System** — Core Java
+**Languages:** Java, Python, JavaScript, SQL
+**Backend & APIs:** Spring Boot, Flask, REST APIs
+**Cloud & DevOps:** Docker, AWS EC2, GitHub Actions, CI/CD, Git
+**AI/ML:** RAG pipelines, embeddings, vector search (FAISS), Scikit-learn, OpenCV
+**Testing:** Pytest, REST API testing, automated test design
 
-## 📄 Research Papers
-- Agile-based StaySmart Booking System — ICSTSDG 2024
-- Counterfeit Currency Detection using ML — AECE 2025
+## 📌 Featured Projects
+
+- **[RAG Pipeline](https://github.com/adelinejoanna22/rag-pipeline)** — Complete Retrieval-Augmented Generation system: ingestion, chunking, local embeddings, FAISS vector search, cross-encoder reranking, and grounded answer generation with a local LLM. 100% retrieval accuracy on evaluation set.
+- **[Book Management System](https://github.com/adelinejoanna22/book-management-system)** — Full-stack app (Spring Boot + React + MySQL), containerized with Docker, deployed to AWS EC2 with a CI/CD pipeline.
+- **[Book Management Test Automation](https://github.com/adelinejoanna22/book-mgmt-test-automation)** — 14-case automated pytest suite covering CRUD, workflows, and validation. 100% pass rate.
+- **[Wi-Fi Packet Analyzer](https://github.com/adelinejoanna22/wifi-packet-analyzer)** — 802.11 packet capture analysis tool built with Scapy — access point detection, auth/association tracking, deauth event flagging.
+- **[TCP Port Scanner](https://github.com/adelinejoanna22/tcp-port-scanner)** — Multithreaded network scanner with service fingerprinting via banner grabbing.
+- **[Currency Detection](https://github.com/adelinejoanna22/currency-detection)** — End-to-end ML pipeline (OpenCV + Scikit-learn) for counterfeit currency detection, deployed as a Flask REST API. Published at AECE 2025.
+
+## 📄 Research
+
+- "Automated Detection of Counterfeit Indian Currency Using Image Processing and Machine Learning" — AECE 2025 International Conference — [IEEE Xplore](https://ieeexplore.ieee.org/document/11386531)
+- "Adaptive Development of StaySmart Booking System through Agile Methodology" — ICSTSDG 2024 — [IEEE Xplore](https://ieeexplore.ieee.org/document/11026328)
+
+## 📫 Reach me
+
+- Portfolio: [adelinejoanna.netlify.app](https://adelinejoanna.netlify.app)
+- Email: adelinejoanna07@gmail.com
